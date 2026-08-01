@@ -1,0 +1,9 @@
+{
+  "name": "telegram-refer-bot",
+  "version": "1.0.0",
+  "main": "api/index.js",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "mongoose": "^8.2.0"
+  }
+}
